@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9FC8BDA92FAA11D30037F6F5 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 9FC8BDA82FAA11CB0037F6F5 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9FC8BD9A2FAA0F940037F6F5 /* Mole.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mole.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FC8BDA82FAA11CB0037F6F5 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		9FC8BD912FAA0F940037F6F5 = {
 			isa = PBXGroup;
 			children = (
+				9FC8BDA82FAA11CB0037F6F5 /* README.md */,
 				9FC8BD9C2FAA0F940037F6F5 /* Mole */,
 				9FC8BD9B2FAA0F940037F6F5 /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9FC8BDA92FAA11D30037F6F5 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
